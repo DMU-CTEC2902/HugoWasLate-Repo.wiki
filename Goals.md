@@ -13,6 +13,7 @@ We will be creating an MVC project about Movie Review Website.
 * UML Diagram
 * ER Diagram
 * Class Diagram
+* Use Case
 
 **Week 23**
 * Create presentation layer for Homepage, movies, actors and directors, post, add post, genres
