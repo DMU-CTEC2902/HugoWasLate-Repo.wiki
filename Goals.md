@@ -5,21 +5,21 @@ We will be creating an MVC project about Movie Review Website.
 # Goals for:
 
 **Week 21**
-* Create design for the pages
+* Create design for the pages +
 
 **Week 22**
-* Create the project
-* Divide the tasks equally
-* UML Diagram
-* ER Diagram
-* Class Diagram
-* Use Case
+* Create the project +
+* Divide the tasks equally +
+* UML Diagram +
+* ER Diagram +
+* Class Diagram +
+* Use Case +
 
 **Week 23**
-* Create presentation layer for Homepage, movies, actors and directors, post, add post, genres
-* Create list of issues
-* Create list of requirements and boundaries for users and admins
-* Create data layer
+* Create presentation layer for Homepage, movies, actors and directors, post, add post, genres +
+* Create list of issues -
+* Create list of requirements and boundaries for users and admins -
+* Create data layer + some of it
 
 **Week 24**
 * Populate database
