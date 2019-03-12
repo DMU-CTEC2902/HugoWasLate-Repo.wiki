@@ -17,7 +17,7 @@ We will be creating an MVC project about Movie Review Website.
 
 **Week 23**
 * Create presentation layer for Homepage, movies, actors and directors, post, add post, genres +
-* Create list of issues -
+* Create list of issues +
 * Create list of requirements and boundaries for users and admins -
 * Create data layer + some of it
 
