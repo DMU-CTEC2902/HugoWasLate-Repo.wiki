@@ -13,7 +13,8 @@ We are going to do Movie review website
 ### Movie
 * Movie information
 * User Reviews
-* User comment
+* User Comment
+* User Rating
 
 ### Post
 * Post information
